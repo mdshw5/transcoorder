@@ -3,7 +3,7 @@ from io import open
 import sys
 
 install_requires = [
-    'six', 'setuptools >= 0.7', 'gffutils', 'simplesam', 'tqdm'
+    'six', 'setuptools >= 0.7', 'gffutils', 'simplesam', 'pyfaidx', 'tqdm'
 ]
 if sys.version_info[0] == 2 and sys.version_info[1] == 6:
     install_requires.extend(['argparse'])
