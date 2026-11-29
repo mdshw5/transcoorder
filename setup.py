@@ -3,7 +3,7 @@ from io import open
 import sys
 
 install_requires = [
-    'six', 'setuptools >= 0.7', 'gffutils', 'simplesam', 'tqdm'
+    'six', 'setuptools >= 0.7', 'gffutils', 'simplesam', 'pyfaidx', 'tqdm'
 ]
 if sys.version_info[0] == 2 and sys.version_info[1] == 6:
     install_requires.extend(['argparse'])
@@ -31,16 +31,18 @@ setup(
     license='MIT',
     packages=['transcoorder'],
     install_requires=install_requires,
+    extras_require={'test': ['pytest']},
+    python_requires='>=3.7',
     entry_points={'console_scripts': ['transcoord = transcoorder.cli:main']},
     classifiers=[
-        "License :: OSI Approved :: BSD License", "Environment :: Console",
+        "License :: OSI Approved :: MIT License", "Environment :: Console",
         "Intended Audience :: Science/Research", "Natural Language :: English",
-        "Operating System :: Unix", "Programming Language :: Python :: 3.5",
-        "Programming Language :: Python :: 3.4",
-        "Programming Language :: Python :: 3.3",
-        "Programming Language :: Python :: 3.2",
-        "Programming Language :: Python :: 2.7",
-        "Programming Language :: Python :: 2.6",
-        "Programming Language :: Python :: Implementation :: PyPy",
+        "Operating System :: Unix", "Programming Language :: Python :: 3",
+        "Programming Language :: Python :: 3.7",
+        "Programming Language :: Python :: 3.8",
+        "Programming Language :: Python :: 3.9",
+        "Programming Language :: Python :: 3.10",
+        "Programming Language :: Python :: 3.11",
+        "Programming Language :: Python :: 3.12",
         "Topic :: Scientific/Engineering :: Bio-Informatics"
     ])
